@@ -4,6 +4,11 @@
 
 ![Preview de maze-game](./docs/preview.png)
 
+| Tabuleiro 50×50 em Ação | Exploração & Contador de Movimentos |
+| :---: | :---: |
+| ![Tabuleiro 50×50 em Ação](./docs/preview-2.png) | ![Exploração & Contador de Movimentos](./docs/preview-3.png) |
+
+
 Jogo 2D de aventura e labirinto no navegador construído com **Next.js 15 + React 19**, onde o jogador guia o personagem **Stuart** em um tabuleiro 50×50 até conquistar o castelo.
 
 ## O que é
