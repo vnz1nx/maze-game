@@ -1,4 +1,8 @@
-# Stuart e o Caminho — Jogo de Labirinto Interativo (`MAZE-GAMER`)
+# Stuart e o Caminho — Jogo de Labirinto Interativo (`maze-game`)
+
+**Demo online:** [labirinto-rho.vercel.app](https://labirinto-rho.vercel.app)
+
+![Preview de maze-game](./docs/preview.png)
 
 Jogo 2D de aventura e labirinto no navegador construído com **Next.js 15 + React 19**, onde o jogador guia o personagem **Stuart** em um tabuleiro 50×50 até conquistar o castelo.
 
@@ -26,8 +30,8 @@ Desenvolvido como projeto prático de lógica de programação e front-end inter
 ### Instalação e execução local
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/vnz1nx/MAZE-GAMER.git
-cd MAZE-GAMER
+git clone https://github.com/vnz1nx/maze-game.git
+cd maze-game
 
 # 2. Instalar dependências
 npm install
@@ -50,3 +54,9 @@ node --test tests/gameLogic.test.mjs
 ### Stack principal
 - **Framework:** Next.js 15, React 19, JavaScript (ESM)
 - **Testes:** Node.js Test Runner (`tests/gameLogic.test.mjs`)
+
+## Decisões Técnicas & Aprendizados
+
+- **Motor de regras desacoplado da UI (`app/jogo/gameLogic.mjs`):** isolar a geração do tabuleiro 50×50, colisão e áreas especiais em módulo ES puro permitiu escrever testes unitários com o `node:test` nativo sem depender de DOM ou frameworks extras.
+- **Geração sem sobreposição com conjunto de posições proibidas (`Set`):** o uso de lookup `O(1)` (`positionKey(row, col)`) evita colisões entre jogador, Excalibur, obstáculos, rio e portão do castelo.
+- **Higiene de build e CI:** removidos artefatos de build do controle de versão (`.next/`) e adicionado workflow no GitHub Actions validando testes unitários e build de produção a cada push.

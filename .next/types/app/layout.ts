@@ -1,4 +1,4 @@
-// File: /home/vnz1nxz/Documentos/Labirinto/app/layout.js
+// File: /home/piedade/Documentos/Projetos/maze-game/app/layout.js
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
